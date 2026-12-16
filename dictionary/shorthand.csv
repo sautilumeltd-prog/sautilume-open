@@ -1,0 +1,53 @@
+code,also_written_as,latin_origin,category,meaning_english,meaning_kiswahili,safety_note,review_status
+OD,"od, o.d.",omni die,frequency,once a day,mara moja kwa siku,In eye prescriptions OD means right eye (oculus dexter). Check whether the medicine is eye drops before reading OD as once a day.,draft
+BD,"bd, b.d., BID, bid",bis die / bis in die,frequency,twice a day,mara mbili kwa siku,"Usually about 12 hours apart, for example morning and evening.",draft
+TDS,"tds, t.d.s., TID, tid",ter die sumendum / ter in die,frequency,three times a day,mara tatu kwa siku,"Usually spread through the waking day, for example morning, afternoon and evening.",draft
+QID,"qid, q.i.d., QDS, qds",quater in die / quater die sumendum,frequency,four times a day,mara nne kwa siku,,draft
+QD,"qd, q.d.",quaque die,frequency,once a day,mara moja kwa siku,Error-prone: easily misread as QID (four times a day). Confirm with the prescriber or pharmacist.,draft
+OM,"om, o.m.",omni mane,frequency,every morning,kila asubuhi,,draft
+ON,"on, o.n.",omni nocte,frequency,every night,kila usiku,,draft
+mane,,mane,timing,in the morning,asubuhi,,draft
+nocte,,nocte,timing,at night,usiku,,draft
+HS,"hs, h.s.",hora somni,timing,at bedtime,wakati wa kwenda kulala,In some older eye prescriptions HS can be confused with half strength. Confirm if unclear.,draft
+EOD,"eod, alt die, a.d.",alternis diebus,frequency,every other day,kila baada ya siku moja,Error-prone: EOD can be misread as every day. Confirm the schedule.,draft
+weekly,"once weekly, 1/52",,frequency,once a week,mara moja kwa wiki,Weekly medicines are dangerous if taken daily by mistake. Confirm the day of the week.,draft
+q4h,"4 hourly, 4hrly",quaque 4 hora,frequency,every 4 hours,kila baada ya saa nne,"In spoken Kiswahili say kila baada ya saa nne, not saa nne alone, which means 10 o'clock in Swahili time.",draft
+q6h,"6 hourly, 6hrly",quaque 6 hora,frequency,every 6 hours,kila baada ya saa sita,Swahili time warning: saa sita alone means 12 o'clock.,draft
+q8h,"8 hourly, 8hrly",quaque 8 hora,frequency,every 8 hours,kila baada ya saa nane,Swahili time warning: saa nane alone means 2 o'clock.,draft
+q12h,"12 hourly, 12hrly",quaque 12 hora,frequency,every 12 hours,kila baada ya saa kumi na mbili,Swahili time warning: saa kumi na mbili alone means 6 o'clock.,draft
+PRN,"prn, p.r.n.",pro re nata,frequency,only when needed,unapohitaji tu,"Should come with a maximum number of doses in a day. If no maximum is written, ask the pharmacist.",draft
+SOS,"sos, s.o.s.",si opus sit,frequency,"if needed, usually as a single dose",ikihitajika,Ask how many times it may be repeated.,draft
+stat,STAT,statim,frequency,"immediately, as one dose now","sasa hivi, dozi moja","Usually given once only, not repeated.",draft
+ud,"u.d., as directed",ut dictum,frequency,as directed by the health worker,kama ulivyoelekezwa,Not enough on its own for a user to act on. Prompt the user to confirm the instructions.,draft
+AC,"ac, a.c.",ante cibum,food,before food,kabla ya kula,Usually 30 minutes to 1 hour before eating.,draft
+PC,"pc, p.c.",post cibum,food,after food,baada ya kula,,draft
+CC,"cc, c.c.",cum cibo,food,with food,pamoja na chakula,In some prescriptions cc means cubic centimetres (the same as ml). Check the context.,draft
+x/7,"3/7, 5/7, 7/7",,duration,for x days (number before the slash),kwa siku x,Read 5/7 as for 5 days. Not a fraction and not a date.,draft
+x/52,"1/52, 2/52, 6/52",,duration,for x weeks,kwa wiki x,Read 2/52 as for 2 weeks.,draft
+x/12,"1/12, 3/12, 6/12",,duration,for x months,kwa miezi x,Read 3/12 as for 3 months. Can be confused with a date such as 3 December.,draft
+1 x 3,"1x3, 1 x 3 x 5/7, 2x2",,pattern,"common Kenyan format: number of tablets times number of times a day, optionally times number of days. 1 x 3 x 5/7 means one tablet three times a day for 5 days",kidonge kimoja mara tatu kwa siku kwa siku tano (kwa mfano wa 1 x 3 x 5/7),"Order is dose, then frequency, then duration. Confirm when the numbers are ambiguous, for example 2 x 1.",draft
+PO,"po, p.o.",per os,route,"by mouth, swallow","kwa mdomo, meza",,draft
+SL,"sl, s.l.",sub lingua,route,"under the tongue, let it dissolve",weka chini ya ulimi iyeyuke,Do not swallow whole.,draft
+top,"topical, ext",,route,apply on the skin,paka kwenye ngozi,Do not swallow.,draft
+PR,"pr, p.r.",per rectum,route,insert into the back passage (rectum),ingiza kwenye njia ya haja kubwa,Do not swallow.,draft
+IM,"im, i.m.",,route,injection into a muscle,sindano kwenye msuli,Given by a health worker.,draft
+IV,"iv, i.v.",,route,injection or drip into a vein,sindano au dripu kwenye mshipa,Given by a health worker.,draft
+SC,"sc, s.c., SQ, subcut",,route,injection under the skin,sindano chini ya ngozi,"Error-prone: SC and SQ can be misread. Some users, for example with insulin, inject themselves after training.",draft
+inh,inhal,,route,breathe in through an inhaler,vuta kwa pumzi kupitia kipulizi,,draft
+OS,"os, o.s.",oculus sinister,eye,left eye,jicho la kushoto,Error-prone: can be confused with OD (right eye) or with once a day.,draft
+OU,"ou, o.u.",oculus uterque,eye,both eyes,macho yote mawili,,draft
+AD (ear),a.d.,auris dextra,ear,right ear,sikio la kulia,Error-prone: confusable with OD (right eye). Check whether the medicine is ear drops.,draft
+AS (ear),a.s.,auris sinistra,ear,left ear,sikio la kushoto,Error-prone: confusable with OS (left eye).,draft
+AU (ear),a.u.,auris utraque,ear,both ears,masikio yote mawili,,draft
+tab,"tabs, t.",tabella,form,tablet,kidonge,,draft
+cap,caps,capsula,form,capsule,kapsuli,Swallow whole unless told otherwise.,draft
+syr,syrup,syrupus,form,syrup,sharubati,,draft
+susp,suspension,,form,liquid medicine that settles; shake well before use,"dawa ya maji, tikisa vizuri kabla ya kutumia",,draft
+gtt,"gtts, drops",guttae,form,drops,matone,,draft
+ung,oint,unguentum,form,ointment,mafuta ya kupaka,,draft
+mg,,,unit,milligrams,miligramu,"Do not confuse with mcg (micrograms), which is 1000 times smaller.",draft
+mcg,"µg, ug",,unit,micrograms,mikrogramu,Error-prone: µg can be misread as mg. Confirm the strength.,draft
+ml,mL,,unit,millilitres,mililita,"Use the measuring cup or syringe that comes with the medicine, not a kitchen spoon.",draft
+tsp,5 ml,,unit,"teaspoon, 5 millilitres","kijiko kidogo, mililita tano","Use a 5 ml measuring spoon or syringe, not a household spoon.",draft
+"i, ii, iii",,,quantity,"one, two, three (Roman numerals for number of tablets)","moja, mbili, tatu",Read ii tabs BD as two tablets twice a day.,draft
+½,"1/2, half",,quantity,half a tablet,nusu ya kidonge,Only split tablets that are scored or that the pharmacist says may be split.,draft
