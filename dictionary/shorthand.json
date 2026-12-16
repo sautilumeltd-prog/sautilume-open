@@ -1,0 +1,531 @@
+{
+  "name": "SautiLume prescription shorthand dictionary",
+  "version": "0.1.0-draft",
+  "licence": "CC-BY-4.0",
+  "languages": [
+    "en",
+    "sw"
+  ],
+  "entries": [
+    {
+      "code": "OD",
+      "also_written_as": "od, o.d.",
+      "latin_origin": "omni die",
+      "category": "frequency",
+      "meaning_english": "once a day",
+      "meaning_kiswahili": "mara moja kwa siku",
+      "safety_note": "In eye prescriptions OD means right eye (oculus dexter). Check whether the medicine is eye drops before reading OD as once a day.",
+      "review_status": "draft"
+    },
+    {
+      "code": "BD",
+      "also_written_as": "bd, b.d., BID, bid",
+      "latin_origin": "bis die / bis in die",
+      "category": "frequency",
+      "meaning_english": "twice a day",
+      "meaning_kiswahili": "mara mbili kwa siku",
+      "safety_note": "Usually about 12 hours apart, for example morning and evening.",
+      "review_status": "draft"
+    },
+    {
+      "code": "TDS",
+      "also_written_as": "tds, t.d.s., TID, tid",
+      "latin_origin": "ter die sumendum / ter in die",
+      "category": "frequency",
+      "meaning_english": "three times a day",
+      "meaning_kiswahili": "mara tatu kwa siku",
+      "safety_note": "Usually spread through the waking day, for example morning, afternoon and evening.",
+      "review_status": "draft"
+    },
+    {
+      "code": "QID",
+      "also_written_as": "qid, q.i.d., QDS, qds",
+      "latin_origin": "quater in die / quater die sumendum",
+      "category": "frequency",
+      "meaning_english": "four times a day",
+      "meaning_kiswahili": "mara nne kwa siku",
+      "safety_note": "",
+      "review_status": "draft"
+    },
+    {
+      "code": "QD",
+      "also_written_as": "qd, q.d.",
+      "latin_origin": "quaque die",
+      "category": "frequency",
+      "meaning_english": "once a day",
+      "meaning_kiswahili": "mara moja kwa siku",
+      "safety_note": "Error-prone: easily misread as QID (four times a day). Confirm with the prescriber or pharmacist.",
+      "review_status": "draft"
+    },
+    {
+      "code": "OM",
+      "also_written_as": "om, o.m.",
+      "latin_origin": "omni mane",
+      "category": "frequency",
+      "meaning_english": "every morning",
+      "meaning_kiswahili": "kila asubuhi",
+      "safety_note": "",
+      "review_status": "draft"
+    },
+    {
+      "code": "ON",
+      "also_written_as": "on, o.n.",
+      "latin_origin": "omni nocte",
+      "category": "frequency",
+      "meaning_english": "every night",
+      "meaning_kiswahili": "kila usiku",
+      "safety_note": "",
+      "review_status": "draft"
+    },
+    {
+      "code": "mane",
+      "also_written_as": "",
+      "latin_origin": "mane",
+      "category": "timing",
+      "meaning_english": "in the morning",
+      "meaning_kiswahili": "asubuhi",
+      "safety_note": "",
+      "review_status": "draft"
+    },
+    {
+      "code": "nocte",
+      "also_written_as": "",
+      "latin_origin": "nocte",
+      "category": "timing",
+      "meaning_english": "at night",
+      "meaning_kiswahili": "usiku",
+      "safety_note": "",
+      "review_status": "draft"
+    },
+    {
+      "code": "HS",
+      "also_written_as": "hs, h.s.",
+      "latin_origin": "hora somni",
+      "category": "timing",
+      "meaning_english": "at bedtime",
+      "meaning_kiswahili": "wakati wa kwenda kulala",
+      "safety_note": "In some older eye prescriptions HS can be confused with half strength. Confirm if unclear.",
+      "review_status": "draft"
+    },
+    {
+      "code": "EOD",
+      "also_written_as": "eod, alt die, a.d.",
+      "latin_origin": "alternis diebus",
+      "category": "frequency",
+      "meaning_english": "every other day",
+      "meaning_kiswahili": "kila baada ya siku moja",
+      "safety_note": "Error-prone: EOD can be misread as every day. Confirm the schedule.",
+      "review_status": "draft"
+    },
+    {
+      "code": "weekly",
+      "also_written_as": "once weekly, 1/52",
+      "latin_origin": "",
+      "category": "frequency",
+      "meaning_english": "once a week",
+      "meaning_kiswahili": "mara moja kwa wiki",
+      "safety_note": "Weekly medicines are dangerous if taken daily by mistake. Confirm the day of the week.",
+      "review_status": "draft"
+    },
+    {
+      "code": "q4h",
+      "also_written_as": "4 hourly, 4hrly",
+      "latin_origin": "quaque 4 hora",
+      "category": "frequency",
+      "meaning_english": "every 4 hours",
+      "meaning_kiswahili": "kila baada ya saa nne",
+      "safety_note": "In spoken Kiswahili say kila baada ya saa nne, not saa nne alone, which means 10 o'clock in Swahili time.",
+      "review_status": "draft"
+    },
+    {
+      "code": "q6h",
+      "also_written_as": "6 hourly, 6hrly",
+      "latin_origin": "quaque 6 hora",
+      "category": "frequency",
+      "meaning_english": "every 6 hours",
+      "meaning_kiswahili": "kila baada ya saa sita",
+      "safety_note": "Swahili time warning: saa sita alone means 12 o'clock.",
+      "review_status": "draft"
+    },
+    {
+      "code": "q8h",
+      "also_written_as": "8 hourly, 8hrly",
+      "latin_origin": "quaque 8 hora",
+      "category": "frequency",
+      "meaning_english": "every 8 hours",
+      "meaning_kiswahili": "kila baada ya saa nane",
+      "safety_note": "Swahili time warning: saa nane alone means 2 o'clock.",
+      "review_status": "draft"
+    },
+    {
+      "code": "q12h",
+      "also_written_as": "12 hourly, 12hrly",
+      "latin_origin": "quaque 12 hora",
+      "category": "frequency",
+      "meaning_english": "every 12 hours",
+      "meaning_kiswahili": "kila baada ya saa kumi na mbili",
+      "safety_note": "Swahili time warning: saa kumi na mbili alone means 6 o'clock.",
+      "review_status": "draft"
+    },
+    {
+      "code": "PRN",
+      "also_written_as": "prn, p.r.n.",
+      "latin_origin": "pro re nata",
+      "category": "frequency",
+      "meaning_english": "only when needed",
+      "meaning_kiswahili": "unapohitaji tu",
+      "safety_note": "Should come with a maximum number of doses in a day. If no maximum is written, ask the pharmacist.",
+      "review_status": "draft"
+    },
+    {
+      "code": "SOS",
+      "also_written_as": "sos, s.o.s.",
+      "latin_origin": "si opus sit",
+      "category": "frequency",
+      "meaning_english": "if needed, usually as a single dose",
+      "meaning_kiswahili": "ikihitajika",
+      "safety_note": "Ask how many times it may be repeated.",
+      "review_status": "draft"
+    },
+    {
+      "code": "stat",
+      "also_written_as": "STAT",
+      "latin_origin": "statim",
+      "category": "frequency",
+      "meaning_english": "immediately, as one dose now",
+      "meaning_kiswahili": "sasa hivi, dozi moja",
+      "safety_note": "Usually given once only, not repeated.",
+      "review_status": "draft"
+    },
+    {
+      "code": "ud",
+      "also_written_as": "u.d., as directed",
+      "latin_origin": "ut dictum",
+      "category": "frequency",
+      "meaning_english": "as directed by the health worker",
+      "meaning_kiswahili": "kama ulivyoelekezwa",
+      "safety_note": "Not enough on its own for a user to act on. Prompt the user to confirm the instructions.",
+      "review_status": "draft"
+    },
+    {
+      "code": "AC",
+      "also_written_as": "ac, a.c.",
+      "latin_origin": "ante cibum",
+      "category": "food",
+      "meaning_english": "before food",
+      "meaning_kiswahili": "kabla ya kula",
+      "safety_note": "Usually 30 minutes to 1 hour before eating.",
+      "review_status": "draft"
+    },
+    {
+      "code": "PC",
+      "also_written_as": "pc, p.c.",
+      "latin_origin": "post cibum",
+      "category": "food",
+      "meaning_english": "after food",
+      "meaning_kiswahili": "baada ya kula",
+      "safety_note": "",
+      "review_status": "draft"
+    },
+    {
+      "code": "CC",
+      "also_written_as": "cc, c.c.",
+      "latin_origin": "cum cibo",
+      "category": "food",
+      "meaning_english": "with food",
+      "meaning_kiswahili": "pamoja na chakula",
+      "safety_note": "In some prescriptions cc means cubic centimetres (the same as ml). Check the context.",
+      "review_status": "draft"
+    },
+    {
+      "code": "x/7",
+      "also_written_as": "3/7, 5/7, 7/7",
+      "latin_origin": "",
+      "category": "duration",
+      "meaning_english": "for x days (number before the slash)",
+      "meaning_kiswahili": "kwa siku x",
+      "safety_note": "Read 5/7 as for 5 days. Not a fraction and not a date.",
+      "review_status": "draft"
+    },
+    {
+      "code": "x/52",
+      "also_written_as": "1/52, 2/52, 6/52",
+      "latin_origin": "",
+      "category": "duration",
+      "meaning_english": "for x weeks",
+      "meaning_kiswahili": "kwa wiki x",
+      "safety_note": "Read 2/52 as for 2 weeks.",
+      "review_status": "draft"
+    },
+    {
+      "code": "x/12",
+      "also_written_as": "1/12, 3/12, 6/12",
+      "latin_origin": "",
+      "category": "duration",
+      "meaning_english": "for x months",
+      "meaning_kiswahili": "kwa miezi x",
+      "safety_note": "Read 3/12 as for 3 months. Can be confused with a date such as 3 December.",
+      "review_status": "draft"
+    },
+    {
+      "code": "1 x 3",
+      "also_written_as": "1x3, 1 x 3 x 5/7, 2x2",
+      "latin_origin": "",
+      "category": "pattern",
+      "meaning_english": "common Kenyan format: number of tablets times number of times a day, optionally times number of days. 1 x 3 x 5/7 means one tablet three times a day for 5 days",
+      "meaning_kiswahili": "kidonge kimoja mara tatu kwa siku kwa siku tano (kwa mfano wa 1 x 3 x 5/7)",
+      "safety_note": "Order is dose, then frequency, then duration. Confirm when the numbers are ambiguous, for example 2 x 1.",
+      "review_status": "draft"
+    },
+    {
+      "code": "PO",
+      "also_written_as": "po, p.o.",
+      "latin_origin": "per os",
+      "category": "route",
+      "meaning_english": "by mouth, swallow",
+      "meaning_kiswahili": "kwa mdomo, meza",
+      "safety_note": "",
+      "review_status": "draft"
+    },
+    {
+      "code": "SL",
+      "also_written_as": "sl, s.l.",
+      "latin_origin": "sub lingua",
+      "category": "route",
+      "meaning_english": "under the tongue, let it dissolve",
+      "meaning_kiswahili": "weka chini ya ulimi iyeyuke",
+      "safety_note": "Do not swallow whole.",
+      "review_status": "draft"
+    },
+    {
+      "code": "top",
+      "also_written_as": "topical, ext",
+      "latin_origin": "",
+      "category": "route",
+      "meaning_english": "apply on the skin",
+      "meaning_kiswahili": "paka kwenye ngozi",
+      "safety_note": "Do not swallow.",
+      "review_status": "draft"
+    },
+    {
+      "code": "PR",
+      "also_written_as": "pr, p.r.",
+      "latin_origin": "per rectum",
+      "category": "route",
+      "meaning_english": "insert into the back passage (rectum)",
+      "meaning_kiswahili": "ingiza kwenye njia ya haja kubwa",
+      "safety_note": "Do not swallow.",
+      "review_status": "draft"
+    },
+    {
+      "code": "IM",
+      "also_written_as": "im, i.m.",
+      "latin_origin": "",
+      "category": "route",
+      "meaning_english": "injection into a muscle",
+      "meaning_kiswahili": "sindano kwenye msuli",
+      "safety_note": "Given by a health worker.",
+      "review_status": "draft"
+    },
+    {
+      "code": "IV",
+      "also_written_as": "iv, i.v.",
+      "latin_origin": "",
+      "category": "route",
+      "meaning_english": "injection or drip into a vein",
+      "meaning_kiswahili": "sindano au dripu kwenye mshipa",
+      "safety_note": "Given by a health worker.",
+      "review_status": "draft"
+    },
+    {
+      "code": "SC",
+      "also_written_as": "sc, s.c., SQ, subcut",
+      "latin_origin": "",
+      "category": "route",
+      "meaning_english": "injection under the skin",
+      "meaning_kiswahili": "sindano chini ya ngozi",
+      "safety_note": "Error-prone: SC and SQ can be misread. Some users, for example with insulin, inject themselves after training.",
+      "review_status": "draft"
+    },
+    {
+      "code": "inh",
+      "also_written_as": "inhal",
+      "latin_origin": "",
+      "category": "route",
+      "meaning_english": "breathe in through an inhaler",
+      "meaning_kiswahili": "vuta kwa pumzi kupitia kipulizi",
+      "safety_note": "",
+      "review_status": "draft"
+    },
+    {
+      "code": "OS",
+      "also_written_as": "os, o.s.",
+      "latin_origin": "oculus sinister",
+      "category": "eye",
+      "meaning_english": "left eye",
+      "meaning_kiswahili": "jicho la kushoto",
+      "safety_note": "Error-prone: can be confused with OD (right eye) or with once a day.",
+      "review_status": "draft"
+    },
+    {
+      "code": "OU",
+      "also_written_as": "ou, o.u.",
+      "latin_origin": "oculus uterque",
+      "category": "eye",
+      "meaning_english": "both eyes",
+      "meaning_kiswahili": "macho yote mawili",
+      "safety_note": "",
+      "review_status": "draft"
+    },
+    {
+      "code": "AD (ear)",
+      "also_written_as": "a.d.",
+      "latin_origin": "auris dextra",
+      "category": "ear",
+      "meaning_english": "right ear",
+      "meaning_kiswahili": "sikio la kulia",
+      "safety_note": "Error-prone: confusable with OD (right eye). Check whether the medicine is ear drops.",
+      "review_status": "draft"
+    },
+    {
+      "code": "AS (ear)",
+      "also_written_as": "a.s.",
+      "latin_origin": "auris sinistra",
+      "category": "ear",
+      "meaning_english": "left ear",
+      "meaning_kiswahili": "sikio la kushoto",
+      "safety_note": "Error-prone: confusable with OS (left eye).",
+      "review_status": "draft"
+    },
+    {
+      "code": "AU (ear)",
+      "also_written_as": "a.u.",
+      "latin_origin": "auris utraque",
+      "category": "ear",
+      "meaning_english": "both ears",
+      "meaning_kiswahili": "masikio yote mawili",
+      "safety_note": "",
+      "review_status": "draft"
+    },
+    {
+      "code": "tab",
+      "also_written_as": "tabs, t.",
+      "latin_origin": "tabella",
+      "category": "form",
+      "meaning_english": "tablet",
+      "meaning_kiswahili": "kidonge",
+      "safety_note": "",
+      "review_status": "draft"
+    },
+    {
+      "code": "cap",
+      "also_written_as": "caps",
+      "latin_origin": "capsula",
+      "category": "form",
+      "meaning_english": "capsule",
+      "meaning_kiswahili": "kapsuli",
+      "safety_note": "Swallow whole unless told otherwise.",
+      "review_status": "draft"
+    },
+    {
+      "code": "syr",
+      "also_written_as": "syrup",
+      "latin_origin": "syrupus",
+      "category": "form",
+      "meaning_english": "syrup",
+      "meaning_kiswahili": "sharubati",
+      "safety_note": "",
+      "review_status": "draft"
+    },
+    {
+      "code": "susp",
+      "also_written_as": "suspension",
+      "latin_origin": "",
+      "category": "form",
+      "meaning_english": "liquid medicine that settles; shake well before use",
+      "meaning_kiswahili": "dawa ya maji, tikisa vizuri kabla ya kutumia",
+      "safety_note": "",
+      "review_status": "draft"
+    },
+    {
+      "code": "gtt",
+      "also_written_as": "gtts, drops",
+      "latin_origin": "guttae",
+      "category": "form",
+      "meaning_english": "drops",
+      "meaning_kiswahili": "matone",
+      "safety_note": "",
+      "review_status": "draft"
+    },
+    {
+      "code": "ung",
+      "also_written_as": "oint",
+      "latin_origin": "unguentum",
+      "category": "form",
+      "meaning_english": "ointment",
+      "meaning_kiswahili": "mafuta ya kupaka",
+      "safety_note": "",
+      "review_status": "draft"
+    },
+    {
+      "code": "mg",
+      "also_written_as": "",
+      "latin_origin": "",
+      "category": "unit",
+      "meaning_english": "milligrams",
+      "meaning_kiswahili": "miligramu",
+      "safety_note": "Do not confuse with mcg (micrograms), which is 1000 times smaller.",
+      "review_status": "draft"
+    },
+    {
+      "code": "mcg",
+      "also_written_as": "µg, ug",
+      "latin_origin": "",
+      "category": "unit",
+      "meaning_english": "micrograms",
+      "meaning_kiswahili": "mikrogramu",
+      "safety_note": "Error-prone: µg can be misread as mg. Confirm the strength.",
+      "review_status": "draft"
+    },
+    {
+      "code": "ml",
+      "also_written_as": "mL",
+      "latin_origin": "",
+      "category": "unit",
+      "meaning_english": "millilitres",
+      "meaning_kiswahili": "mililita",
+      "safety_note": "Use the measuring cup or syringe that comes with the medicine, not a kitchen spoon.",
+      "review_status": "draft"
+    },
+    {
+      "code": "tsp",
+      "also_written_as": "5 ml",
+      "latin_origin": "",
+      "category": "unit",
+      "meaning_english": "teaspoon, 5 millilitres",
+      "meaning_kiswahili": "kijiko kidogo, mililita tano",
+      "safety_note": "Use a 5 ml measuring spoon or syringe, not a household spoon.",
+      "review_status": "draft"
+    },
+    {
+      "code": "i, ii, iii",
+      "also_written_as": "",
+      "latin_origin": "",
+      "category": "quantity",
+      "meaning_english": "one, two, three (Roman numerals for number of tablets)",
+      "meaning_kiswahili": "moja, mbili, tatu",
+      "safety_note": "Read ii tabs BD as two tablets twice a day.",
+      "review_status": "draft"
+    },
+    {
+      "code": "½",
+      "also_written_as": "1/2, half",
+      "latin_origin": "",
+      "category": "quantity",
+      "meaning_english": "half a tablet",
+      "meaning_kiswahili": "nusu ya kidonge",
+      "safety_note": "Only split tablets that are scored or that the pharmacist says may be split.",
+      "review_status": "draft"
+    }
+  ]
+}
